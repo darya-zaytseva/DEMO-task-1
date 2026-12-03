@@ -1,0 +1,12 @@
+C:\Users\MSI 2024\source\repos\ComfortProducts\bin\Debug\ComfortProducts.exe.config
+C:\Users\MSI 2024\source\repos\ComfortProducts\bin\Debug\ComfortProducts.exe
+C:\Users\MSI 2024\source\repos\ComfortProducts\bin\Debug\ComfortProducts.pdb
+C:\Users\MSI 2024\source\repos\ComfortProducts\obj\Debug\ComfortProducts.csproj.AssemblyReference.cache
+C:\Users\MSI 2024\source\repos\ComfortProducts\obj\Debug\ComfortProducts.MainForm.resources
+C:\Users\MSI 2024\source\repos\ComfortProducts\obj\Debug\ComfortProducts.ProductEditForm.resources
+C:\Users\MSI 2024\source\repos\ComfortProducts\obj\Debug\ComfortProducts.Properties.Resources.resources
+C:\Users\MSI 2024\source\repos\ComfortProducts\obj\Debug\ComfortProducts.WorkshopsForm.resources
+C:\Users\MSI 2024\source\repos\ComfortProducts\obj\Debug\ComfortProducts.csproj.GenerateResource.cache
+C:\Users\MSI 2024\source\repos\ComfortProducts\obj\Debug\ComfortProducts.csproj.CoreCompileInputs.cache
+C:\Users\MSI 2024\source\repos\ComfortProducts\obj\Debug\ComfortProducts.exe
+C:\Users\MSI 2024\source\repos\ComfortProducts\obj\Debug\ComfortProducts.pdb
